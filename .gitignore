@@ -132,3 +132,9 @@ GoogleFindMyTools/Auth/secrets.json
 # IDE
 .vscode/
 .idea/
+# Sensitive files
+GoogleFindMyTools/Auth/secrets.json
+GoogleFindMyTools/ESP32Firmware/build/
+GoogleFindMyTools/ESP32Firmware/sdkconfig.old
+*.pyc
+__pycache__/
