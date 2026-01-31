@@ -111,3 +111,24 @@ iOSInjectionProject/
 
 # Exports folder 
 Exports/
+
+# ESP-IDF (too large - install separately)
+esp-idf/
+
+# Python virtual environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# ESP32 build artifacts
+GoogleFindMyTools/ESP32Firmware/build/
+GoogleFindMyTools/ZephyrFirmware/build/
+
+# Auth secrets (sensitive)
+GoogleFindMyTools/Auth/secrets.json
+
+# IDE
+.vscode/
+.idea/
