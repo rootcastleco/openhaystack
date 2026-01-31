@@ -138,3 +138,6 @@ GoogleFindMyTools/ESP32Firmware/build/
 GoogleFindMyTools/ESP32Firmware/sdkconfig.old
 *.pyc
 __pycache__/
+rei_track/build/
+rei_track/.dart_tool/
+rei_track/.idea/
